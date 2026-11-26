@@ -1,0 +1,28 @@
+# Local inputs, validated outputs, and optional downloads
+/data/
+/inputs/
+/downloads/
+
+# Tableau packages, extracts, source packages, and recovery files
+*.twbx
+*.hyper
+*.tdsx
+*.tde
+*.twbr
+*.twb~
+
+# Exported tables and downloaded archives should stay local
+*.csv
+*.xlsx
+*.duckdb
+*.duckdb.wal
+*.zip
+
+# Python and workstation files
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.env
+.env.*

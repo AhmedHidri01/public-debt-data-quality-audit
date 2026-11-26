@@ -1,0 +1,1445 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!-- Dashboard supplied by the project owner. Data: IMF World Economic Outlook, October 2025 and October 2026. Original Tableau build: 2026.3.2 (20263.26.1120.1648); XML version: 18.1. This repository copy retains the original sheets, calculations, filters and layout, uses local CSV connections and contains no bundled data. -->
+<workbook xmlns:user="http://www.tableausoftware.com/xml/user" original-version="18.1" source-build="2026.3.2 (20263.26.1120.1648)" source-platform="mac" version="18.1">
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <WindowsPersistSimpleIdentifiers />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name="ui.encoding.shelf.height" value="24" />
+    <preference name="ui.shelf.height" value="26" />
+  </preferences>
+  <datasources>
+    <datasource caption="revisioni_weo_paese_anno" inline="true" name="federated.114p2pj1kgll811cjdjxk1a2t0ed" version="18.1">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="revisioni_weo_paese_anno" name="textscan.0s6f22t0jbtt4q1ebhjqu1qxgwul">
+            <connection class="textscan" directory="../data/processed/tableau" filename="revisioni_weo_paese_anno.csv" />
+          </named-connection>
+        </named-connections>
+        <relation connection="textscan.0s6f22t0jbtt4q1ebhjqu1qxgwul" name="revisioni_weo_paese_anno.csv" table="[revisioni_weo_paese_anno#csv]" type="table">
+          <columns character-set="UTF-8" header="yes" locale="en" separator=",">
+            <column datatype="string" name="paese_iso3" ordinal="0" />
+            <column datatype="string" name="paese" ordinal="1" />
+            <column datatype="integer" name="anno_riferimento" ordinal="2" />
+            <column datatype="string" name="periodo" ordinal="3" />
+            <column datatype="string" name="indicatore_weo" ordinal="4" />
+            <column datatype="real" name="weo_ott2025_pct_pil" ordinal="5" />
+            <column datatype="real" name="weo_ott2026_pct_pil" ordinal="6" />
+            <column datatype="real" name="revisione_pp" ordinal="7" />
+            <column datatype="real" name="revisione_assoluta_pp" ordinal="8" />
+            <column datatype="string" name="direzione_revisione" ordinal="9" />
+            <column datatype="string" name="disponibilita_edizioni" ordinal="10" />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class="capability">
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[revisioni_weo_paese_anno.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="character-set">"UTF-8"</attribute>
+              <attribute datatype="string" name="collation">"en_GB"</attribute>
+              <attribute datatype="string" name="currency">"¤"</attribute>
+              <attribute datatype="string" name="field-delimiter">","</attribute>
+              <attribute datatype="string" name="header-row">"true"</attribute>
+              <attribute datatype="string" name="locale">"en"</attribute>
+              <attribute datatype="string" name="single-char">""</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>paese_iso3</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[paese_iso3]</local-name>
+            <parent-name>[revisioni_weo_paese_anno.csv]</parent-name>
+            <remote-alias>paese_iso3</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag="0" name="LEN_RGB" />
+            <object-id>[revisioni_weo_paese_anno.csv_022B9D42CD1D47F38C69C8D3EBE34FE9]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>paese</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[paese]</local-name>
+            <parent-name>[revisioni_weo_paese_anno.csv]</parent-name>
+            <remote-alias>paese</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag="0" name="LEN_RGB" />
+            <object-id>[revisioni_weo_paese_anno.csv_022B9D42CD1D47F38C69C8D3EBE34FE9]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>anno_riferimento</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[anno_riferimento]</local-name>
+            <parent-name>[revisioni_weo_paese_anno.csv]</parent-name>
+            <remote-alias>anno_riferimento</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[revisioni_weo_paese_anno.csv_022B9D42CD1D47F38C69C8D3EBE34FE9]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>periodo</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[periodo]</local-name>
+            <parent-name>[revisioni_weo_paese_anno.csv]</parent-name>
+            <remote-alias>periodo</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag="0" name="LEN_RGB" />
+            <object-id>[revisioni_weo_paese_anno.csv_022B9D42CD1D47F38C69C8D3EBE34FE9]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>indicatore_weo</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[indicatore_weo]</local-name>
+            <parent-name>[revisioni_weo_paese_anno.csv]</parent-name>
+            <remote-alias>indicatore_weo</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag="0" name="LEN_RGB" />
+            <object-id>[revisioni_weo_paese_anno.csv_022B9D42CD1D47F38C69C8D3EBE34FE9]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>weo_ott2025_pct_pil</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[weo_ott2025_pct_pil]</local-name>
+            <parent-name>[revisioni_weo_paese_anno.csv]</parent-name>
+            <remote-alias>weo_ott2025_pct_pil</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[revisioni_weo_paese_anno.csv_022B9D42CD1D47F38C69C8D3EBE34FE9]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>weo_ott2026_pct_pil</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[weo_ott2026_pct_pil]</local-name>
+            <parent-name>[revisioni_weo_paese_anno.csv]</parent-name>
+            <remote-alias>weo_ott2026_pct_pil</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[revisioni_weo_paese_anno.csv_022B9D42CD1D47F38C69C8D3EBE34FE9]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>revisione_pp</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[revisione_pp]</local-name>
+            <parent-name>[revisioni_weo_paese_anno.csv]</parent-name>
+            <remote-alias>revisione_pp</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[revisioni_weo_paese_anno.csv_022B9D42CD1D47F38C69C8D3EBE34FE9]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>revisione_assoluta_pp</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[revisione_assoluta_pp]</local-name>
+            <parent-name>[revisioni_weo_paese_anno.csv]</parent-name>
+            <remote-alias>revisione_assoluta_pp</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[revisioni_weo_paese_anno.csv_022B9D42CD1D47F38C69C8D3EBE34FE9]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>direzione_revisione</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[direzione_revisione]</local-name>
+            <parent-name>[revisioni_weo_paese_anno.csv]</parent-name>
+            <remote-alias>direzione_revisione</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag="0" name="LEN_RGB" />
+            <object-id>[revisioni_weo_paese_anno.csv_022B9D42CD1D47F38C69C8D3EBE34FE9]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>disponibilita_edizioni</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[disponibilita_edizioni]</local-name>
+            <parent-name>[revisioni_weo_paese_anno.csv]</parent-name>
+            <remote-alias>disponibilita_edizioni</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag="0" name="LEN_RGB" />
+            <object-id>[revisioni_weo_paese_anno.csv_022B9D42CD1D47F38C69C8D3EBE34FE9]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled="yes" />
+      <column caption="revisioni_weo_paese_anno.csv" datatype="table" name="[__tableau_internal_object_id__].[revisioni_weo_paese_anno.csv_022B9D42CD1D47F38C69C8D3EBE34FE9]" role="measure" type="quantitative" />
+      <column aggregation="Sum" caption="Reference Year" datatype="integer" name="[anno_riferimento]" role="dimension" type="ordinal" />
+      <column caption="Direzione Revisione" datatype="string" name="[direzione_revisione]" role="dimension" type="nominal">
+        <aliases>
+          <alias key="&quot;Mancante&quot;" value="Missing" />
+          <alias key="&quot;Negativa&quot;" value="Negative" />
+          <alias key="&quot;Positiva&quot;" value="Positive" />
+          <alias key="&quot;Zero&quot;" value="Unchanged" />
+        </aliases>
+      </column>
+      <column caption="Disponibilita Edizioni" datatype="string" name="[disponibilita_edizioni]" role="dimension" type="nominal" />
+      <column caption="Indicatore Weo" datatype="string" name="[indicatore_weo]" role="dimension" type="nominal" />
+      <column caption="Country" datatype="string" name="[paese]" role="dimension" type="nominal" />
+      <column caption="Paese Iso3" datatype="string" name="[paese_iso3]" role="dimension" type="nominal" />
+      <column caption="Periodo" datatype="string" name="[periodo]" role="dimension" type="nominal" />
+      <column caption="Revisione Assoluta Pp" datatype="real" name="[revisione_assoluta_pp]" role="measure" type="quantitative" />
+      <column caption="Revisione Pp" datatype="real" name="[revisione_pp]" role="measure" type="quantitative" />
+      <column caption="Weo Ott2025 Pct Pil" datatype="real" default-format="n#,##0.000;-#,##0.000" name="[weo_ott2025_pct_pil]" role="measure" type="quantitative" />
+      <column caption="Weo Ott2026 Pct Pil" datatype="real" default-format="n#,##0.000;-#,##0.000" name="[weo_ott2026_pct_pil]" role="measure" type="quantitative" />
+      <column-instance column="[direzione_revisione]" derivation="None" name="[none:direzione_revisione:nk]" pivot="key" type="nominal" />
+      <layout dim-ordering="alphabetic" measure-ordering="alphabetic" show-structure="true" />
+      <style>
+        <style-rule element="mark">
+          <encoding attr="color" field="[none:direzione_revisione:nk]" type="palette">
+            <map to="#4e79a7">
+              <bucket>"Positiva"</bucket>
+            </map>
+            <map to="#76b7b2">
+              <bucket>"Zero"</bucket>
+            </map>
+            <map to="#bab0ac">
+              <bucket>"Mancante"</bucket>
+            </map>
+            <map to="#f28e2b">
+              <bucket>"Negativa"</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key="[Country].[Name]" value="&quot;United States&quot;" />
+      </semantic-values>
+      <date-options start-of-week="monday" />
+      <object-graph>
+        <objects>
+          <object caption="revisioni_weo_paese_anno.csv" id="revisioni_weo_paese_anno.csv_022B9D42CD1D47F38C69C8D3EBE34FE9">
+            <properties context="">
+              <relation connection="textscan.0s6f22t0jbtt4q1ebhjqu1qxgwul" name="revisioni_weo_paese_anno.csv" table="[revisioni_weo_paese_anno#csv]" type="table">
+                <columns character-set="UTF-8" header="yes" locale="en" separator=",">
+                  <column datatype="string" name="paese_iso3" ordinal="0" />
+                  <column datatype="string" name="paese" ordinal="1" />
+                  <column datatype="integer" name="anno_riferimento" ordinal="2" />
+                  <column datatype="string" name="periodo" ordinal="3" />
+                  <column datatype="string" name="indicatore_weo" ordinal="4" />
+                  <column datatype="real" name="weo_ott2025_pct_pil" ordinal="5" />
+                  <column datatype="real" name="weo_ott2026_pct_pil" ordinal="6" />
+                  <column datatype="real" name="revisione_pp" ordinal="7" />
+                  <column datatype="real" name="revisione_assoluta_pp" ordinal="8" />
+                  <column datatype="string" name="direzione_revisione" ordinal="9" />
+                  <column datatype="string" name="disponibilita_edizioni" ordinal="10" />
+                </columns>
+              </relation>
+            </properties>
+            </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption="revisioni_weo_paese_periodo" inline="true" name="federated.1pth0vm139ymsi19s90o308d5blw" version="18.1">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="revisioni_weo_paese_periodo" name="textscan.1u5v1hy0v3g64u16d91e70c52dt3">
+            <connection class="textscan" directory="../data/processed/tableau" filename="revisioni_weo_paese_periodo.csv" />
+          </named-connection>
+        </named-connections>
+        <relation connection="textscan.1u5v1hy0v3g64u16d91e70c52dt3" name="revisioni_weo_paese_periodo.csv" table="[revisioni_weo_paese_periodo#csv]" type="table">
+          <columns character-set="UTF-8" header="yes" locale="en" separator=",">
+            <column datatype="string" name="paese_iso3" ordinal="0" />
+            <column datatype="string" name="paese" ordinal="1" />
+            <column datatype="string" name="periodo" ordinal="2" />
+            <column datatype="string" name="indicatore_weo" ordinal="3" />
+            <column datatype="integer" name="anni_attesi" ordinal="4" />
+            <column datatype="integer" name="anni_con_weo_ott2025" ordinal="5" />
+            <column datatype="integer" name="anni_con_weo_ott2026" ordinal="6" />
+            <column datatype="integer" name="coppie_confrontabili" ordinal="7" />
+            <column datatype="integer" name="revisioni_pari_a_zero" ordinal="8" />
+            <column datatype="integer" name="anni_senza_coppia" ordinal="9" />
+            <column datatype="real" name="revisione_media_pp" ordinal="10" />
+            <column datatype="real" name="revisione_media_assoluta_pp" ordinal="11" />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class="capability">
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[revisioni_weo_paese_periodo.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="character-set">"UTF-8"</attribute>
+              <attribute datatype="string" name="collation">"en_GB"</attribute>
+              <attribute datatype="string" name="currency">"¤"</attribute>
+              <attribute datatype="string" name="field-delimiter">","</attribute>
+              <attribute datatype="string" name="header-row">"true"</attribute>
+              <attribute datatype="string" name="locale">"en"</attribute>
+              <attribute datatype="string" name="single-char">""</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>paese_iso3</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[paese_iso3]</local-name>
+            <parent-name>[revisioni_weo_paese_periodo.csv]</parent-name>
+            <remote-alias>paese_iso3</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag="0" name="LEN_RGB" />
+            <object-id>[revisioni_weo_paese_periodo.csv_DBA6DAF53E25491D8C4FD0E3F43CE185]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>paese</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[paese]</local-name>
+            <parent-name>[revisioni_weo_paese_periodo.csv]</parent-name>
+            <remote-alias>paese</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag="0" name="LEN_RGB" />
+            <object-id>[revisioni_weo_paese_periodo.csv_DBA6DAF53E25491D8C4FD0E3F43CE185]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>periodo</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[periodo]</local-name>
+            <parent-name>[revisioni_weo_paese_periodo.csv]</parent-name>
+            <remote-alias>periodo</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag="0" name="LEN_RGB" />
+            <object-id>[revisioni_weo_paese_periodo.csv_DBA6DAF53E25491D8C4FD0E3F43CE185]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>indicatore_weo</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[indicatore_weo]</local-name>
+            <parent-name>[revisioni_weo_paese_periodo.csv]</parent-name>
+            <remote-alias>indicatore_weo</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag="0" name="LEN_RGB" />
+            <object-id>[revisioni_weo_paese_periodo.csv_DBA6DAF53E25491D8C4FD0E3F43CE185]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>anni_attesi</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[anni_attesi]</local-name>
+            <parent-name>[revisioni_weo_paese_periodo.csv]</parent-name>
+            <remote-alias>anni_attesi</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[revisioni_weo_paese_periodo.csv_DBA6DAF53E25491D8C4FD0E3F43CE185]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>anni_con_weo_ott2025</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[anni_con_weo_ott2025]</local-name>
+            <parent-name>[revisioni_weo_paese_periodo.csv]</parent-name>
+            <remote-alias>anni_con_weo_ott2025</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[revisioni_weo_paese_periodo.csv_DBA6DAF53E25491D8C4FD0E3F43CE185]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>anni_con_weo_ott2026</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[anni_con_weo_ott2026]</local-name>
+            <parent-name>[revisioni_weo_paese_periodo.csv]</parent-name>
+            <remote-alias>anni_con_weo_ott2026</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[revisioni_weo_paese_periodo.csv_DBA6DAF53E25491D8C4FD0E3F43CE185]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>coppie_confrontabili</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[coppie_confrontabili]</local-name>
+            <parent-name>[revisioni_weo_paese_periodo.csv]</parent-name>
+            <remote-alias>coppie_confrontabili</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[revisioni_weo_paese_periodo.csv_DBA6DAF53E25491D8C4FD0E3F43CE185]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>revisioni_pari_a_zero</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[revisioni_pari_a_zero]</local-name>
+            <parent-name>[revisioni_weo_paese_periodo.csv]</parent-name>
+            <remote-alias>revisioni_pari_a_zero</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[revisioni_weo_paese_periodo.csv_DBA6DAF53E25491D8C4FD0E3F43CE185]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>anni_senza_coppia</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[anni_senza_coppia]</local-name>
+            <parent-name>[revisioni_weo_paese_periodo.csv]</parent-name>
+            <remote-alias>anni_senza_coppia</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[revisioni_weo_paese_periodo.csv_DBA6DAF53E25491D8C4FD0E3F43CE185]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>revisione_media_pp</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[revisione_media_pp]</local-name>
+            <parent-name>[revisioni_weo_paese_periodo.csv]</parent-name>
+            <remote-alias>revisione_media_pp</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[revisioni_weo_paese_periodo.csv_DBA6DAF53E25491D8C4FD0E3F43CE185]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>revisione_media_assoluta_pp</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[revisione_media_assoluta_pp]</local-name>
+            <parent-name>[revisioni_weo_paese_periodo.csv]</parent-name>
+            <remote-alias>revisione_media_assoluta_pp</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[revisioni_weo_paese_periodo.csv_DBA6DAF53E25491D8C4FD0E3F43CE185]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled="yes" />
+      <column caption="Non-Zero Revisions" datatype="integer" name="[Calculation_3667904067883008]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="[coppie_confrontabili] - [revisioni_pari_a_zero]" />
+      </column>
+      <column caption="revisioni_weo_paese_periodo.csv" datatype="table" name="[__tableau_internal_object_id__].[revisioni_weo_paese_periodo.csv_DBA6DAF53E25491D8C4FD0E3F43CE185]" role="measure" type="quantitative" />
+      <column caption="Anni Attesi" datatype="integer" name="[anni_attesi]" role="measure" type="quantitative" />
+      <column caption="Anni Con Weo Ott2025" datatype="integer" name="[anni_con_weo_ott2025]" role="measure" type="quantitative" />
+      <column caption="Anni Con Weo Ott2026" datatype="integer" name="[anni_con_weo_ott2026]" role="measure" type="quantitative" />
+      <column caption="Anni Senza Coppia" datatype="integer" name="[anni_senza_coppia]" role="measure" type="quantitative" />
+      <column caption="Coppie Confrontabili" datatype="integer" name="[coppie_confrontabili]" role="measure" type="quantitative" />
+      <column caption="Indicatore Weo" datatype="string" name="[indicatore_weo]" role="dimension" type="nominal" />
+      <column caption="Paese" datatype="string" name="[paese]" role="dimension" type="nominal" />
+      <column caption="Paese Iso3" datatype="string" name="[paese_iso3]" role="dimension" type="nominal" />
+      <column caption="Periodo" datatype="string" name="[periodo]" role="dimension" type="nominal" />
+      <column caption="Revisione Media Assoluta Pp" datatype="real" default-format="n#,##0.000;-#,##0.000" name="[revisione_media_assoluta_pp]" role="measure" type="quantitative" />
+      <column caption="Revisione Media Pp" datatype="real" name="[revisione_media_pp]" role="measure" type="quantitative" />
+      <column caption="Revisioni Pari A Zero" datatype="integer" name="[revisioni_pari_a_zero]" role="measure" type="quantitative" />
+      <layout dim-ordering="alphabetic" measure-ordering="alphabetic" show-structure="true" />
+      <semantic-values>
+        <semantic-value key="[Country].[Name]" value="&quot;United States&quot;" />
+      </semantic-values>
+      <date-options start-of-week="monday" />
+      <object-graph>
+        <objects>
+          <object caption="revisioni_weo_paese_periodo.csv" id="revisioni_weo_paese_periodo.csv_DBA6DAF53E25491D8C4FD0E3F43CE185">
+            <properties context="">
+              <relation connection="textscan.1u5v1hy0v3g64u16d91e70c52dt3" name="revisioni_weo_paese_periodo.csv" table="[revisioni_weo_paese_periodo#csv]" type="table">
+                <columns character-set="UTF-8" header="yes" locale="en" separator=",">
+                  <column datatype="string" name="paese_iso3" ordinal="0" />
+                  <column datatype="string" name="paese" ordinal="1" />
+                  <column datatype="string" name="periodo" ordinal="2" />
+                  <column datatype="string" name="indicatore_weo" ordinal="3" />
+                  <column datatype="integer" name="anni_attesi" ordinal="4" />
+                  <column datatype="integer" name="anni_con_weo_ott2025" ordinal="5" />
+                  <column datatype="integer" name="anni_con_weo_ott2026" ordinal="6" />
+                  <column datatype="integer" name="coppie_confrontabili" ordinal="7" />
+                  <column datatype="integer" name="revisioni_pari_a_zero" ordinal="8" />
+                  <column datatype="integer" name="anni_senza_coppia" ordinal="9" />
+                  <column datatype="real" name="revisione_media_pp" ordinal="10" />
+                  <column datatype="real" name="revisione_media_assoluta_pp" ordinal="11" />
+                </columns>
+              </relation>
+            </properties>
+            </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name="Annual Debt Revisions">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true">General Government Debt Revisions by Reference Year</run>
+            <run>Æ
+</run>
+            <run fontsize="11">IMF WEO October 2026 vs October 2025 · Percentage points</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="revisioni_weo_paese_anno" name="federated.114p2pj1kgll811cjdjxk1a2t0ed" />
+          </datasources>
+          <datasource-dependencies datasource="federated.114p2pj1kgll811cjdjxk1a2t0ed">
+            <column aggregation="Sum" caption="Reference Year" datatype="integer" name="[anno_riferimento]" role="dimension" type="ordinal" />
+            <column-instance column="[anno_riferimento]" derivation="None" name="[none:anno_riferimento:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[paese]" derivation="None" name="[none:paese:nk]" pivot="key" type="nominal" />
+            <column caption="Country" datatype="string" name="[paese]" role="dimension" type="nominal" />
+            <column caption="Revisione Pp" datatype="real" name="[revisione_pp]" role="measure" type="quantitative" />
+            <column-instance column="[revisione_pp]" derivation="Sum" name="[sum:revisione_pp:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[weo_ott2025_pct_pil]" derivation="Sum" name="[sum:weo_ott2025_pct_pil:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[weo_ott2026_pct_pil]" derivation="Sum" name="[sum:weo_ott2026_pct_pil:qk]" pivot="key" type="quantitative" />
+            <column caption="Weo Ott2025 Pct Pil" datatype="real" default-format="n#,##0.000;-#,##0.000" name="[weo_ott2025_pct_pil]" role="measure" type="quantitative" />
+            <column caption="Weo Ott2026 Pct Pil" datatype="real" default-format="n#,##0.000;-#,##0.000" name="[weo_ott2026_pct_pil]" role="measure" type="quantitative" />
+          </datasource-dependencies>
+          <filter class="categorical" column="[federated.114p2pj1kgll811cjdjxk1a2t0ed].[none:paese:nk]">
+            <groupfilter function="member" level="[none:paese:nk]" member="&quot;Regno Unito&quot;" user:ui-domain="database" user:ui-enumeration="inclusive" user:ui-marker="enumerate" />
+          </filter>
+          <slices>
+            <column>[federated.114p2pj1kgll811cjdjxk1a2t0ed].[none:paese:nk]</column>
+          </slices>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="axis">
+            <encoding attr="space" class="0" field="[federated.114p2pj1kgll811cjdjxk1a2t0ed].[none:anno_riferimento:qk]" field-type="quantitative" max="2024" min="2000" range-type="fixed" scope="cols" type="space" />
+            <format attr="title" class="0" field="[federated.114p2pj1kgll811cjdjxk1a2t0ed].[sum:revisione_pp:qk]" scope="rows" value="Revision Pp" />
+            <format attr="title" class="0" field="[federated.114p2pj1kgll811cjdjxk1a2t0ed].[none:anno_riferimento:qk]" scope="cols" value="Reference Year" />
+          </style-rule>
+          <style-rule element="quick-filter">
+            <format attr="title" field="[federated.114p2pj1kgll811cjdjxk1a2t0ed].[none:paese:nk]" value="Country">
+              <formatted-text>
+                <run>Country</run>
+              </formatted-text>
+            </format>
+          </style-rule>
+          <style-rule element="tooltip">
+            <format attr="background-color" value="#ffffff" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <encodings>
+              <tooltip column="[federated.114p2pj1kgll811cjdjxk1a2t0ed].[sum:weo_ott2025_pct_pil:qk]" />
+              <tooltip column="[federated.114p2pj1kgll811cjdjxk1a2t0ed].[sum:weo_ott2026_pct_pil:qk]" />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor="#000000" fontname="Menlo">Reference Year:</run>
+                <run fontcolor="#757575">Æ	</run>
+                <run bold="true">&lt;[federated.114p2pj1kgll811cjdjxk1a2t0ed].[none:anno_riferimento:qk]&gt;</run>
+                <run>Æ
+</run>
+                <run fontcolor="#000000" fontname="Menlo">WEO October 2025:</run>
+                <run fontcolor="#757575">Æ	</run>
+                <run bold="true">&lt;[federated.114p2pj1kgll811cjdjxk1a2t0ed].[sum:weo_ott2025_pct_pil:qk]&gt; % of GDP</run>
+                <run>Æ
+</run>
+                <run fontcolor="#000000" fontname="Menlo">WEO October 2026:</run>
+                <run fontcolor="#757575">Æ	</run>
+                <run bold="true">&lt;[federated.114p2pj1kgll811cjdjxk1a2t0ed].[sum:weo_ott2026_pct_pil:qk]&gt; % of GDP</run>
+                <run>Æ
+
+</run>
+                <run fontcolor="#000000" fontname="Menlo">Revision (2026 - 2025):</run>
+                <run fontcolor="#757575">Æ	</run>
+                <run bold="true">&lt;[federated.114p2pj1kgll811cjdjxk1a2t0ed].[sum:revisione_pp:qk]&gt; pp</run>
+                <run>Æ
+</run>
+              </formatted-text>
+            </customized-tooltip>
+          </pane>
+        </panes>
+        <rows>[federated.114p2pj1kgll811cjdjxk1a2t0ed].[sum:revisione_pp:qk]</rows>
+        <cols>[federated.114p2pj1kgll811cjdjxk1a2t0ed].[none:anno_riferimento:qk]</cols>
+      </table>
+      <simple-id uuid="{20E64153-2F61-4534-AE66-6EFC587EC350}" />
+    </worksheet>
+    <worksheet name="Comparable Country-Year Pairs">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="revisioni_weo_paese_periodo" name="federated.1pth0vm139ymsi19s90o308d5blw" />
+          </datasources>
+          <datasource-dependencies datasource="federated.1pth0vm139ymsi19s90o308d5blw">
+            <column caption="Coppie Confrontabili" datatype="integer" name="[coppie_confrontabili]" role="measure" type="quantitative" />
+            <column-instance column="[coppie_confrontabili]" derivation="Sum" name="[sum:coppie_confrontabili:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Automatic" />
+            <encodings>
+              <text column="[federated.1pth0vm139ymsi19s90o308d5blw].[sum:coppie_confrontabili:qk]" />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold="true" fontalignment="0" fontsize="12">COMPARABLE COUNTRY-YEAR PAIRS</run>
+                <run fontalignment="0">Æ
+</run>
+                <run bold="true" fontalignment="0" fontsize="32">&lt;[federated.1pth0vm139ymsi19s90o308d5blw].[sum:coppie_confrontabili:qk]&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element="cell">
+                <format attr="text-align" value="center" />
+                <format attr="vertical-align" value="center" />
+              </style-rule>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid="{D96C3587-381F-49C7-A719-5A8CA42FCCED}" />
+    </worksheet>
+    <worksheet name="Country Revision Comparison">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontcolor="#000000" fontname="Benton Sans Book">Average Absolute Debt Revisions by Country</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="revisioni_weo_paese_periodo" name="federated.1pth0vm139ymsi19s90o308d5blw" />
+          </datasources>
+          <datasource-dependencies datasource="federated.1pth0vm139ymsi19s90o308d5blw">
+            <column-instance column="[paese]" derivation="None" name="[none:paese:nk]" pivot="key" type="nominal" />
+            <column-instance column="[periodo]" derivation="None" name="[none:periodo:nk]" pivot="key" type="nominal" />
+            <column caption="Paese" datatype="string" name="[paese]" role="dimension" type="nominal" />
+            <column caption="Periodo" datatype="string" name="[periodo]" role="dimension" type="nominal" />
+            <column caption="Revisione Media Assoluta Pp" datatype="real" default-format="n#,##0.000;-#,##0.000" name="[revisione_media_assoluta_pp]" role="measure" type="quantitative" />
+            <column-instance column="[revisione_media_assoluta_pp]" derivation="Sum" name="[sum:revisione_media_assoluta_pp:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <computed-sort column="[federated.1pth0vm139ymsi19s90o308d5blw].[none:paese:nk]" direction="DESC" using="[federated.1pth0vm139ymsi19s90o308d5blw].[sum:revisione_media_assoluta_pp:qk]" />
+          <filter class="categorical" column="[federated.1pth0vm139ymsi19s90o308d5blw].[none:periodo:nk]">
+            <groupfilter function="member" level="[none:periodo:nk]" member="&quot;2013-2024&quot;" user:ui-domain="database" user:ui-enumeration="inclusive" user:ui-marker="enumerate" />
+          </filter>
+          <slices>
+            <column>[federated.1pth0vm139ymsi19s90o308d5blw].[none:periodo:nk]</column>
+          </slices>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="axis">
+            <format attr="title" class="0" field="[federated.1pth0vm139ymsi19s90o308d5blw].[sum:revisione_media_assoluta_pp:qk]" scope="cols" value="Average Absolute Revision (pp)" />
+          </style-rule>
+          <style-rule element="quick-filter">
+            <format attr="title" field="[federated.1pth0vm139ymsi19s90o308d5blw].[none:periodo:nk]" value="Reference Period ">
+              <formatted-text>
+                <run>Reference Period </run>
+              </formatted-text>
+            </format>
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Automatic" />
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1pth0vm139ymsi19s90o308d5blw].[none:paese:nk]</rows>
+        <cols>[federated.1pth0vm139ymsi19s90o308d5blw].[sum:revisione_media_assoluta_pp:qk]</cols>
+      </table>
+      <simple-id uuid="{1A967DAD-D50E-4A0F-8181-E5DB6D2031DA}" />
+    </worksheet>
+    <worksheet name="Non-Zero Revisions">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="revisioni_weo_paese_periodo" name="federated.1pth0vm139ymsi19s90o308d5blw" />
+          </datasources>
+          <datasource-dependencies datasource="federated.1pth0vm139ymsi19s90o308d5blw">
+            <column caption="Non-Zero Revisions" datatype="integer" name="[Calculation_3667904067883008]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="[coppie_confrontabili] - [revisioni_pari_a_zero]" />
+            </column>
+            <column caption="Coppie Confrontabili" datatype="integer" name="[coppie_confrontabili]" role="measure" type="quantitative" />
+            <column caption="Revisioni Pari A Zero" datatype="integer" name="[revisioni_pari_a_zero]" role="measure" type="quantitative" />
+            <column-instance column="[Calculation_3667904067883008]" derivation="Sum" name="[sum:Calculation_3667904067883008:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Automatic" />
+            <encodings>
+              <text column="[federated.1pth0vm139ymsi19s90o308d5blw].[sum:Calculation_3667904067883008:qk]" />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold="true" fontalignment="0" fontsize="12">NON-ZERO REVISIONS</run>
+                <run fontalignment="0">Æ
+</run>
+                <run bold="true" fontalignment="0" fontsize="32">&lt;[federated.1pth0vm139ymsi19s90o308d5blw].[sum:Calculation_3667904067883008:qk]&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element="cell">
+                <format attr="text-align" value="center" />
+                <format attr="vertical-align" value="center" />
+              </style-rule>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid="{666D2399-75B4-471F-BC48-52C2681D8787}" />
+    </worksheet>
+    <worksheet name="Revision Direction Heatmap">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontcolor="#000000" fontname="Benton Sans Book">Debt Revision Direction by Country and Year</run>
+            <run>Æ
+</run>
+            <run fontcolor="#000000" fontname="Benton Sans Book" fontsize="11">IMF WEO October 2026 vs October 2025 · Reference years 2000–2024</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="revisioni_weo_paese_anno" name="federated.114p2pj1kgll811cjdjxk1a2t0ed" />
+          </datasources>
+          <datasource-dependencies datasource="federated.114p2pj1kgll811cjdjxk1a2t0ed">
+            <column aggregation="Sum" caption="Reference Year" datatype="integer" name="[anno_riferimento]" role="dimension" type="ordinal" />
+            <column caption="Direzione Revisione" datatype="string" name="[direzione_revisione]" role="dimension" type="nominal">
+              <aliases>
+                <alias key="&quot;Mancante&quot;" value="Missing" />
+                <alias key="&quot;Negativa&quot;" value="Negative" />
+                <alias key="&quot;Positiva&quot;" value="Positive" />
+                <alias key="&quot;Zero&quot;" value="Unchanged" />
+              </aliases>
+            </column>
+            <column-instance column="[anno_riferimento]" derivation="None" name="[none:anno_riferimento:ok]" pivot="key" type="ordinal" />
+            <column-instance column="[direzione_revisione]" derivation="None" name="[none:direzione_revisione:nk]" pivot="key" type="nominal" />
+            <column-instance column="[paese]" derivation="None" name="[none:paese:nk]" pivot="key" type="nominal" />
+            <column caption="Country" datatype="string" name="[paese]" role="dimension" type="nominal" />
+            <column caption="Revisione Pp" datatype="real" name="[revisione_pp]" role="measure" type="quantitative" />
+            <column-instance column="[revisione_pp]" derivation="Sum" name="[sum:revisione_pp:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[weo_ott2025_pct_pil]" derivation="Sum" name="[sum:weo_ott2025_pct_pil:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[weo_ott2026_pct_pil]" derivation="Sum" name="[sum:weo_ott2026_pct_pil:qk]" pivot="key" type="quantitative" />
+            <column caption="Weo Ott2025 Pct Pil" datatype="real" default-format="n#,##0.000;-#,##0.000" name="[weo_ott2025_pct_pil]" role="measure" type="quantitative" />
+            <column caption="Weo Ott2026 Pct Pil" datatype="real" default-format="n#,##0.000;-#,##0.000" name="[weo_ott2026_pct_pil]" role="measure" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="legend-title-text">
+            <format attr="color" field="[federated.114p2pj1kgll811cjdjxk1a2t0ed].[none:direzione_revisione:nk]" value="Revision Direction">
+              <formatted-text>
+                <run fontcolor="#000000" fontname="Menlo">Revision Direction</run>
+              </formatted-text>
+            </format>
+          </style-rule>
+          <style-rule element="tooltip">
+            <format attr="background-color" value="#ffffff" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Square" />
+            <mark-sizing mark-sizing-setting="marks-scaling-off" />
+            <encodings>
+              <color column="[federated.114p2pj1kgll811cjdjxk1a2t0ed].[none:direzione_revisione:nk]" />
+              <tooltip column="[federated.114p2pj1kgll811cjdjxk1a2t0ed].[sum:weo_ott2025_pct_pil:qk]" />
+              <tooltip column="[federated.114p2pj1kgll811cjdjxk1a2t0ed].[sum:weo_ott2026_pct_pil:qk]" />
+              <tooltip column="[federated.114p2pj1kgll811cjdjxk1a2t0ed].[sum:revisione_pp:qk]" />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor="#000000" fontname="Menlo">Country:</run>
+                <run fontcolor="#757575">Æ	</run>
+                <run bold="true">&lt;[federated.114p2pj1kgll811cjdjxk1a2t0ed].[none:paese:nk]&gt;</run>
+                <run>Æ
+</run>
+                <run fontcolor="#000000" fontname="Menlo">Reference Year: </run>
+                <run fontcolor="#757575">Æ	</run>
+                <run bold="true">&lt;[federated.114p2pj1kgll811cjdjxk1a2t0ed].[none:anno_riferimento:ok]&gt;</run>
+                <run>Æ
+
+
+</run>
+                <run fontcolor="#000000" fontname="Menlo">WEO October 2025:</run>
+                <run fontcolor="#757575">Æ	</run>
+                <run bold="true">&lt;[federated.114p2pj1kgll811cjdjxk1a2t0ed].[sum:weo_ott2025_pct_pil:qk]&gt;</run>
+                <run fontcolor="#000000" fontname="Menlo">% of GDP</run>
+                <run>Æ
+</run>
+                <run fontcolor="#000000" fontname="Menlo">WEO October 2026: </run>
+                <run bold="true">&lt;[federated.114p2pj1kgll811cjdjxk1a2t0ed].[sum:weo_ott2026_pct_pil:qk]&gt;</run>
+                <run fontcolor="#000000" fontname="Menlo">% of GDP</run>
+                <run>Æ
+
+</run>
+                <run fontcolor="#000000" fontname="Menlo">Revision (2026 − 2025):</run>
+                <run fontcolor="#757575">Æ	</run>
+                <run bold="true">&lt;[federated.114p2pj1kgll811cjdjxk1a2t0ed].[sum:revisione_pp:qk]&gt;</run>
+                <run fontcolor="#000000" fontname="Menlo">pp</run>
+                <run>Æ
+</run>
+                <run fontcolor="#000000" fontname="Menlo">Direction:</run>
+                <run fontcolor="#757575">Æ	</run>
+                <run bold="true">&lt;[federated.114p2pj1kgll811cjdjxk1a2t0ed].[none:direzione_revisione:nk]&gt;</run>
+              </formatted-text>
+            </customized-tooltip>
+            <style>
+              <style-rule element="mark">
+                <format attr="size" value="1.7251380681991577" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.114p2pj1kgll811cjdjxk1a2t0ed].[none:paese:nk]</rows>
+        <cols>[federated.114p2pj1kgll811cjdjxk1a2t0ed].[none:anno_riferimento:ok]</cols>
+      </table>
+      <simple-id uuid="{14184CAF-C8F5-4979-85A6-1E24605CBC1B}" />
+    </worksheet>
+    <worksheet name="Total Country-Year Observations">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="revisioni_weo_paese_anno" name="federated.114p2pj1kgll811cjdjxk1a2t0ed" />
+          </datasources>
+          <datasource-dependencies datasource="federated.114p2pj1kgll811cjdjxk1a2t0ed">
+            <column-instance column="[__tableau_internal_object_id__].[revisioni_weo_paese_anno.csv_022B9D42CD1D47F38C69C8D3EBE34FE9]" derivation="Count" name="[__tableau_internal_object_id__].[cnt:revisioni_weo_paese_anno.csv_022B9D42CD1D47F38C69C8D3EBE34FE9:qk]" pivot="key" type="quantitative" />
+            <column caption="revisioni_weo_paese_anno.csv" datatype="table" name="[__tableau_internal_object_id__].[revisioni_weo_paese_anno.csv_022B9D42CD1D47F38C69C8D3EBE34FE9]" role="measure" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Automatic" />
+            <encodings>
+              <text column="[federated.114p2pj1kgll811cjdjxk1a2t0ed].[__tableau_internal_object_id__].[cnt:revisioni_weo_paese_anno.csv_022B9D42CD1D47F38C69C8D3EBE34FE9:qk]" />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontalignment="0" fontname="Menlo" fontsize="12">TOTAL OBSERVATIONS</run>
+                <run fontalignment="0">Æ
+</run>
+                <run bold="true" fontalignment="0" fontsize="32">&lt;[federated.114p2pj1kgll811cjdjxk1a2t0ed].[__tableau_internal_object_id__].[cnt:revisioni_weo_paese_anno.csv_022B9D42CD1D47F38C69C8D3EBE34FE9:qk]&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element="cell">
+                <format attr="wrap" value="auto" />
+                <format attr="vertical-align" value="center" />
+                <format attr="text-align" value="center" />
+              </style-rule>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid="{FE7C0723-FF5B-4771-937E-9F4EFB0ED9C9}" />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder="true" name="Dashboard 1">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Public Debt Revisions Monitor
+</run>
+            <run fontsize="11">IMF World Economic Outlook · October 2025 vs October 2026</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style />
+      <size maxheight="1000" maxwidth="1150" minheight="1000" minwidth="1150" sizing-mode="fixed" />
+      <datasources>
+        <datasource caption="revisioni_weo_paese_anno" name="federated.114p2pj1kgll811cjdjxk1a2t0ed" />
+        <datasource caption="revisioni_weo_paese_periodo" name="federated.1pth0vm139ymsi19s90o308d5blw" />
+      </datasources>
+      <datasource-dependencies datasource="federated.114p2pj1kgll811cjdjxk1a2t0ed">
+        <column-instance column="[paese]" derivation="None" name="[none:paese:nk]" pivot="key" type="nominal" />
+        <column caption="Country" datatype="string" name="[paese]" role="dimension" type="nominal" />
+      </datasource-dependencies>
+      <datasource-dependencies datasource="federated.1pth0vm139ymsi19s90o308d5blw">
+        <column-instance column="[periodo]" derivation="None" name="[none:periodo:nk]" pivot="key" type="nominal" />
+        <column caption="Periodo" datatype="string" name="[periodo]" role="dimension" type="nominal" />
+      </datasource-dependencies>
+      <zones>
+        <zone h="100000" id="4" type-v2="layout-basic" w="100000" x="0" y="0">
+          <zone h="53500" id="10" param="horz" type-v2="layout-flow" w="98608" x="696" y="800">
+            <zone h="53500" id="28" is-fixed="true" type-v2="layout-basic" w="84695" x="696" y="800">
+              <zone h="18397" id="5" param="vert" type-v2="layout-flow" w="84695" x="696" y="800">
+                <zone h="6300" id="7" type-v2="title" w="84695" x="696" y="800">
+                  <zone-style>
+                    <format attr="border-color" value="#444444" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                  </zone-style>
+                </zone>
+                <zone h="12097" id="22" layout-strategy-id="distribute-evenly" param="horz" type-v2="layout-flow" w="84695" x="696" y="7100">
+                  <zone h="12100" id="23" name="Total Country-Year Observations" show-title="false" w="28261" x="696" y="7100">
+                    <zone-style>
+                      <format attr="border-color" value="#444444" />
+                      <format attr="border-style" value="none" />
+                      <format attr="border-width" value="0" />
+                      <format attr="margin" value="4" />
+                    </zone-style>
+                  </zone>
+                  <zone h="12100" id="24" name="Comparable Country-Year Pairs" show-title="false" w="28260" x="28957" y="7100">
+                    <zone-style>
+                      <format attr="border-color" value="#444444" />
+                      <format attr="border-style" value="none" />
+                      <format attr="border-width" value="0" />
+                      <format attr="margin" value="4" />
+                    </zone-style>
+                  </zone>
+                  <zone h="12100" id="25" name="Non-Zero Revisions" show-title="false" w="28174" x="57217" y="7100">
+                    <zone-style>
+                      <format attr="border-color" value="#444444" />
+                      <format attr="border-style" value="none" />
+                      <format attr="border-width" value="0" />
+                      <format attr="margin" value="4" />
+                    </zone-style>
+                  </zone>
+                </zone>
+              </zone>
+              <zone h="35103" id="29" param="vert" type-v2="layout-flow" w="84695" x="696" y="19197">
+                <zone h="35103" id="6" type-v2="layout-basic" w="84695" x="696" y="19197">
+                  <zone h="35103" id="8" name="Annual Debt Revisions" w="42348" x="696" y="19197">
+                    <zone-style>
+                      <format attr="border-color" value="#444444" />
+                      <format attr="border-style" value="none" />
+                      <format attr="border-width" value="0" />
+                      <format attr="margin" value="4" />
+                    </zone-style>
+                  </zone>
+                  <zone h="35103" id="12" name="Country Revision Comparison" w="42347" x="43044" y="19197">
+                    <zone-style>
+                      <format attr="border-color" value="#444444" />
+                      <format attr="border-style" value="none" />
+                      <format attr="border-width" value="0" />
+                      <format attr="margin" value="4" />
+                    </zone-style>
+                  </zone>
+                </zone>
+              </zone>
+            </zone>
+            <zone fixed-size="160" h="53500" id="9" is-fixed="true" param="vert" type-v2="layout-flow" w="13913" x="85391" y="800">
+              <zone h="5200" id="11" mode="dropdown" name="Annual Debt Revisions" param="[federated.114p2pj1kgll811cjdjxk1a2t0ed].[none:paese:nk]" type-v2="filter" w="13913" x="85391" y="800">
+                <zone-style>
+                  <format attr="border-color" value="#444444" />
+                  <format attr="border-style" value="none" />
+                  <format attr="border-width" value="0" />
+                  <format attr="margin" value="4" />
+                </zone-style>
+              </zone>
+              <zone h="5200" id="13" mode="dropdown" name="Country Revision Comparison" param="[federated.1pth0vm139ymsi19s90o308d5blw].[none:periodo:nk]" type-v2="filter" w="13913" x="85391" y="6000">
+                <zone-style>
+                  <format attr="border-color" value="#444444" />
+                  <format attr="border-style" value="none" />
+                  <format attr="border-width" value="0" />
+                  <format attr="margin" value="4" />
+                </zone-style>
+              </zone>
+              <zone h="10600" id="17" name="Revision Direction Heatmap" pane-specification-id="0" param="[federated.114p2pj1kgll811cjdjxk1a2t0ed].[none:direzione_revisione:nk]" type-v2="color" w="13913" x="85391" y="11200">
+                <zone-style>
+                  <format attr="border-color" value="#444444" />
+                  <format attr="border-style" value="none" />
+                  <format attr="border-width" value="0" />
+                  <format attr="margin" value="4" />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone h="21600" id="16" name="Revision Direction Heatmap" w="98608" x="696" y="54300">
+            <zone-style>
+              <format attr="border-color" value="#444444" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="4" />
+            </zone-style>
+          </zone>
+          <zone forceUpdate="true" h="23300" id="32" type-v2="text" w="98608" x="696" y="75900">
+            <formatted-text>
+              <run bold="true" fontcolor="#000000">About this dashboard</run>
+              <run>
+
+Revision (pp) = IMF WEO October 2026 minus October 2025, for the same reference year.
+
+The KPIs and heatmap cover all five countries (2000–2024). The Country filter controls the annual line chart; the Period filter controls the country comparison.
+
+Zero revisions are distinct from missing observations. Revisions do not necessarily indicate statistical errors.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="border-color" value="#444444" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="4" />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr="border-color" value="#444444" />
+            <format attr="border-style" value="none" />
+            <format attr="border-width" value="0" />
+            <format attr="margin" value="8" />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated="true" name="Phone">
+          <layout-options>
+            <title>
+              <formatted-text>
+                <run>Public Debt Revisions Monitor
+</run>
+                <run fontsize="11">IMF World Economic Outlook · October 2025 vs October 2026</run>
+              </formatted-text>
+            </title>
+          </layout-options>
+          <size maxheight="1500" minheight="1500" sizing-mode="vscroll" />
+          <zones>
+            <zone h="100000" id="38" type-v2="layout-basic" w="100000" x="0" y="0">
+              <zone h="98400" id="37" param="vert" type-v2="layout-flow" w="98608" x="696" y="800">
+                <zone h="6300" id="7" type-v2="title" w="84695" x="696" y="800">
+                  <zone-style>
+                    <format attr="border-color" value="#444444" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+                <zone fixed-size="113" h="12100" id="23" is-fixed="true" name="Total Country-Year Observations" show-title="false" w="28261" x="696" y="7100">
+                  <zone-style>
+                    <format attr="border-color" value="#444444" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+                <zone fixed-size="113" h="12100" id="24" is-fixed="true" name="Comparable Country-Year Pairs" show-title="false" w="28260" x="28957" y="7100">
+                  <zone-style>
+                    <format attr="border-color" value="#444444" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+                <zone fixed-size="113" h="12100" id="25" is-fixed="true" name="Non-Zero Revisions" show-title="false" w="28174" x="57217" y="7100">
+                  <zone-style>
+                    <format attr="border-color" value="#444444" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+                <zone h="5200" id="11" mode="dropdown" name="Annual Debt Revisions" param="[federated.114p2pj1kgll811cjdjxk1a2t0ed].[none:paese:nk]" type-v2="filter" w="13913" x="85391" y="800">
+                  <zone-style>
+                    <format attr="border-color" value="#444444" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+                <zone fixed-size="280" h="35103" id="8" is-fixed="true" name="Annual Debt Revisions" w="42348" x="696" y="19197">
+                  <zone-style>
+                    <format attr="border-color" value="#444444" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+                <zone h="5200" id="13" mode="dropdown" name="Country Revision Comparison" param="[federated.1pth0vm139ymsi19s90o308d5blw].[none:periodo:nk]" type-v2="filter" w="13913" x="85391" y="6000">
+                  <zone-style>
+                    <format attr="border-color" value="#444444" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+                <zone fixed-size="280" h="35103" id="12" is-fixed="true" name="Country Revision Comparison" w="42347" x="43044" y="19197">
+                  <zone-style>
+                    <format attr="border-color" value="#444444" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+                <zone fixed-size="208" h="21600" id="16" is-fixed="true" name="Revision Direction Heatmap" w="98608" x="696" y="54300">
+                  <zone-style>
+                    <format attr="border-color" value="#444444" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+                <zone h="10600" id="17" name="Revision Direction Heatmap" pane-specification-id="0" param="[federated.114p2pj1kgll811cjdjxk1a2t0ed].[none:direzione_revisione:nk]" type-v2="color" w="13913" x="85391" y="11200">
+                  <zone-style>
+                    <format attr="border-color" value="#444444" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate="true" h="23300" id="32" type-v2="text" w="98608" x="696" y="75900">
+                  <formatted-text>
+                    <run bold="true" fontcolor="#000000">About this dashboard</run>
+                    <run>
+
+Revision (pp) = IMF WEO October 2026 minus October 2025, for the same reference year.
+
+The KPIs and heatmap cover all five countries (2000–2024). The Country filter controls the annual line chart; the Period filter controls the country comparison.
+
+Zero revisions are distinct from missing observations. Revisions do not necessarily indicate statistical errors.</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr="border-color" value="#444444" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr="border-color" value="#444444" />
+                <format attr="border-style" value="none" />
+                <format attr="border-width" value="0" />
+                <format attr="margin" value="8" />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid="{FF818707-223F-44C3-9260-5BF8EAD87317}" />
+    </dashboard>
+  </dashboards>
+  <windows source-height="51">
+    <window class="worksheet" name="Annual Debt Revisions">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+        <edge name="right">
+          <strip size="160">
+            <card mode="dropdown" param="[federated.114p2pj1kgll811cjdjxk1a2t0ed].[none:paese:nk]" type="filter" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.114p2pj1kgll811cjdjxk1a2t0ed].[none:anno_riferimento:ok]</field>
+            <field>[federated.114p2pj1kgll811cjdjxk1a2t0ed].[none:paese:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid="{A6B3C900-AD2F-4BF5-92B9-8870E4E1CB3D}" />
+    </window>
+    <window class="worksheet" name="Country Revision Comparison">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+        <edge name="right">
+          <strip size="160">
+            <card mode="dropdown" param="[federated.1pth0vm139ymsi19s90o308d5blw].[none:periodo:nk]" type="filter" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1pth0vm139ymsi19s90o308d5blw].[none:paese:nk]</field>
+            <field>[federated.1pth0vm139ymsi19s90o308d5blw].[none:periodo:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid="{2DBF6BA4-ABE5-413C-8BF9-01DB80911E11}" />
+    </window>
+    <window class="dashboard" maximized="true" name="Dashboard 1">
+      <viewpoints>
+        <viewpoint name="Annual Debt Revisions">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Comparable Country-Year Pairs">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Country Revision Comparison">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Non-Zero Revisions">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Revision Direction Heatmap">
+          <zoom type="fit-width" />
+        </viewpoint>
+        <viewpoint name="Total Country-Year Observations">
+          <zoom type="entire-view" />
+        </viewpoint>
+      </viewpoints>
+      <active id="-1" />
+      <simple-id uuid="{D2ADBBB3-FC58-4175-BDB3-E87893392844}" />
+    </window>
+    <window class="worksheet" name="Revision Direction Heatmap">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+        <edge name="right">
+          <strip size="160">
+            <card pane-specification-id="0" param="[federated.114p2pj1kgll811cjdjxk1a2t0ed].[none:direzione_revisione:nk]" type="color" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="fit-width" />
+        <highlight>
+          <color-one-way>
+            <field>[federated.114p2pj1kgll811cjdjxk1a2t0ed].[none:anno_riferimento:ok]</field>
+            <field>[federated.114p2pj1kgll811cjdjxk1a2t0ed].[none:paese:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid="{0937EDBE-61E9-41F7-A852-401F311A2272}" />
+    </window>
+    <window class="worksheet" name="Total Country-Year Observations">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+      <simple-id uuid="{C8721FB7-B178-4BAB-AD8C-06F1AE34B989}" />
+    </window>
+    <window class="worksheet" name="Comparable Country-Year Pairs">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+      <simple-id uuid="{FFC38698-062E-462D-8693-5F6D36E425B7}" />
+    </window>
+    <window class="worksheet" name="Non-Zero Revisions">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+      <simple-id uuid="{C1623B72-E2F1-4AC1-9BBD-7506BD8856C8}" />
+    </window>
+  </windows>
+  </workbook>
