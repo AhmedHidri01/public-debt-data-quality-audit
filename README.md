@@ -60,6 +60,8 @@ The two analytical tables and all three Tableau CSVs matched the earlier validat
 
 **Interactive dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/ahmed.hidri/viz/PublicDebtRevisionsMonitorIMFWEO20252026/Dashboard1)
 
+![Public Debt Revisions Monitor — Tableau Dashboard](docs/images/dashboard.png)
+
 The project author built the six worksheets and dashboard by hand in Tableau Public Desktop. The repository copy preserves the dashboard and uses local CSV connections. Generate the CSVs with the steps above, then open [`tableau/Public_Debt_Revisions_Dashboard.twb`](tableau/Public_Debt_Revisions_Dashboard.twb) in Tableau Desktop. If prompted to locate the files, select `revisioni_weo_paese_anno.csv` and `revisioni_weo_paese_periodo.csv` from **`data/processed/tableau/`**. The eight-country coverage CSV is a separate source for coverage analysis. Each workbook sheet uses the source appropriate to its level of detail.
 
 For local use, the workbook was authored in Tableau 2026.3.2. Use a compatible version and preserve the supplied field names. Tableau Desktop Free Edition supports local live data. If using Tableau Desktop Public Edition and an extract is required, reconnect each source to its CSV and create a local extract. The data must be present to render the workbook. [Tableau edition comparison](https://help.tableau.com/current/pro/desktop/en-us/desktop_comparison.htm) · [Create local extracts](https://help.tableau.com/current/pro/desktop/en-us/extracting_data.htm)
