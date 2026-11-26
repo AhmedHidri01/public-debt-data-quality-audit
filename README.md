@@ -87,3 +87,7 @@ docs/                 # source terms, verification and portfolio wording
 ```
 
 The project records source links and hashes and shares compact findings. Source files, generated tables and packaged Tableau extracts stay local. Source data remain subject to the providers’ terms. [Data sources and reuse](docs/DATA_SOURCES.md) · [Portfolio wording](docs/PORTFOLIO.md)
+
+## License
+
+The original project code and accompanying documentation are released under the [MIT License](LICENSE). This license does **not** grant additional rights to third-party IMF or World Bank datasets or their source materials; those remain governed by the respective providers' terms. See [Data sources and reuse](docs/DATA_SOURCES.md).
